@@ -1,0 +1,11 @@
+{
+  "processed_events": [],
+  "sessions": {},
+  "pending_tasks": [],
+  "last_run": null,
+  "stats": {
+    "claude_calls": 0,
+    "gemini_calls": 0,
+    "tasks_completed": 0
+  }
+}

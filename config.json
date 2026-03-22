@@ -1,0 +1,26 @@
+{
+  "repos": [],
+  "routing": {
+    "claude": {
+      "triggers": ["code_review", "architecture", "debug", "refactor", "pr_review", "complex"],
+      "model": "sonnet",
+      "effort": "high"
+    },
+    "gemini": {
+      "triggers": ["summarize", "triage", "scan", "large_file", "quick", "search"],
+      "model": "gemini-2.5-pro"
+    }
+  },
+  "schedule": {
+    "interval_minutes": 10,
+    "active_hours": { "start": 8, "end": 22 }
+  },
+  "context": {
+    "memory_dir": "C:/Users/patrick/.claude/projects/C--Users-patrick/memory",
+    "inject_memory": true
+  },
+  "notifications": {
+    "gh_comment": true,
+    "label_processed": "ai-processed"
+  }
+}
