@@ -1,5 +1,15 @@
 {
-  "repos": [],
+  "repos": [
+    "eulalie367-arduino/workflow",
+    "eulalie367-arduino/drone",
+    "eulalie367-arduino/Acropolis_Live",
+    "eulalie367-arduino/AutomagigInaCan",
+    "eulalie367-arduino/Micro",
+    "eulalie367-arduino/Micro-phase2-v2",
+    "eulalie367-arduino/turret",
+    "eulalie367-arduino/Arduino",
+    "eulalie367-arduino/arduino-board-reference"
+  ],
   "routing": {
     "claude": {
       "triggers": ["code_review", "architecture", "debug", "refactor", "pr_review", "complex"],
